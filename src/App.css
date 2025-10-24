@@ -1,0 +1,13 @@
+/* App.css */
+button {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.show {
+  color: green;
+}
